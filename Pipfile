@@ -6,6 +6,7 @@ name = "pypi"
 [packages]
 wxpython = "*"
 arrow = "*"
+py2app = "*"
 
 [dev-packages]
 autopep8 = "*"

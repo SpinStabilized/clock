@@ -39,11 +39,6 @@ class ClockApp(wx.App):
         self.main_frame: Union[MainFrame, None] = None
 
     @property
-    def DEFAULT_APP_SIZE(self) -> Tuple[int, int]:
-        """Default main window size."""
-        return (700, 200)
-
-    @property
     def HUMAN_APP_NAME(self) -> str:
         """The title of the application"""
         return 'Clock'
@@ -60,7 +55,6 @@ class ClockApp(wx.App):
         self.app_config = AppConfig()
 
         self.main_frame = MainFrame(self.app_config, None,
-                                    size=self.DEFAULT_APP_SIZE,
                                     title=self.HUMAN_APP_NAME)
         self.main_frame.Show()
         return True

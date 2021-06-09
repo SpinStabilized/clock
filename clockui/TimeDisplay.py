@@ -41,7 +41,7 @@ class TimeDisplay(wx.Panel):
 
         self.time_text: wx.StaticText = wx.StaticText(self)
         self.time_text.SetFont(
-            wx.Font(30, wx.FONTFAMILY_TELETYPE, wx.NORMAL, wx.NORMAL, faceName="Input Mono"))
+            wx.Font(30, wx.FONTFAMILY_TELETYPE, wx.NORMAL, wx.NORMAL, faceName="Courier New"))
 
         self.sizer: wx.BoxSizer = wx.BoxSizer(wx.VERTICAL)
         self.sizer.Add(self.time_text, 1, wx.ALL | wx.EXPAND, 3)
