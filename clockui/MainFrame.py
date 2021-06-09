@@ -8,8 +8,7 @@ application.
 from __future__ import annotations
 
 import logging
-# from pydispatch import dispatcher
-# import sys
+import sys
 import wx
 
 from .AppConfig import AppConfig
@@ -52,10 +51,14 @@ class MainFrame(wx.Frame):
         for tz_info in self.app_config.timezones:
             self.time_displays.append(TimeDisplay(tz_info, self.pnl))
         
-        self.sizer: wx.BoxSizer = wx.BoxSizer(wx.VERTICAL)
+        self.pnl_sizer: wx.BoxSizer = wx.BoxSizer(wx.VERTICAL)
         for time_disp in self.time_displays:
-            self.sizer.Add(time_disp, 0, wx.ALL | wx.EXPAND, 3)
-        self.pnl.SetSizer(self.sizer)
+            self.pnl_sizer.Add(time_disp, 0, wx.ALL | wx.EXPAND, 3)
+        self.pnl.SetSizerAndFit(self.pnl_sizer)
+        
+        self.sizer: wx.BoxSizer = wx.BoxSizer(wx.VERTICAL)
+        self.sizer.Add(self.pnl, 0, wx.ALL | wx.EXPAND, 3)
+        self.SetSizerAndFit(self.sizer)
 
         self.makeMenuBar()
 
