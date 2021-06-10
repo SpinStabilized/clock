@@ -2,8 +2,6 @@
 
 ## Todo
 
-- [ ] Look into more LCD like fonts
-- [ ] Look into basing the color of each display to the local day/night
 - [ ] Create a proper application icon
 
 ## In Progress
