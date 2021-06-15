@@ -46,9 +46,9 @@ class TimeDisplay(wx.Panel):
         self.sizer: wx.BoxSizer = wx.BoxSizer(wx.VERTICAL)
         self.sizer.Add(self.time_text, 1, wx.ALL | wx.EXPAND, 3)
         self.SetSizer(self.sizer)
-        self.update()
+        self.update(arrow.utcnow())
     
-    def update(self):
-        now = arrow.utcnow().to(self.tz_id)
+    def update(self, current_time):
+        now = current_time.to(self.tz_id)
         now_text = now.format('YYYY/DDDD HH:mm:ss (UTC ZZ)')
         self.time_text.SetLabel('{:<4s}{}'.format(self.tz_label, now_text))

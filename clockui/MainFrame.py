@@ -7,6 +7,7 @@ application.
 """
 from __future__ import annotations
 
+import arrow
 import logging
 import sys
 import wx
@@ -66,9 +67,11 @@ class MainFrame(wx.Frame):
         logger.info('Application Initialized')
 
     def on_timer(self):
+        now = arrow.utcnow()
         for time_disp in self.time_displays:
-            time_disp.update()
-        wx.CallLater(1000, self.on_timer)
+            time_disp.update(now)
+        delay = max([1, 1000 - (arrow.utcnow().microsecond/1000)])
+        wx.CallLater(delay, self.on_timer)
 
     def makeMenuBar(self) -> None:
         """Build the menu bar for this application and add it to the application.
