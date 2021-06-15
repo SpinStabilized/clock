@@ -70,7 +70,7 @@ class MainFrame(wx.Frame):
         now = arrow.utcnow()
         for time_disp in self.time_displays:
             time_disp.update(now)
-        delay = max([1, 1000 - (arrow.utcnow().microsecond/1000)])
+        delay = min(999, max([1, 1000 - (arrow.utcnow().microsecond/1000)]))
         wx.CallLater(delay, self.on_timer)
 
     def makeMenuBar(self) -> None:

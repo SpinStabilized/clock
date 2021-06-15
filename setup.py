@@ -10,7 +10,13 @@ from setuptools import setup
 APP = ['Clock.py']
 DATA_FILES = []
 RESOURCES = []
-OPTIONS = {'resources': RESOURCES}
+OPTIONS = {
+    'iconfile': 'resources/clock.icns',
+    'plist': {
+        'CFBundleShortVersionString': '0.1.0',
+        'CFBundleIdentifier': 'gov.nasa.xrism.Clock',
+    }
+}
 
 setup(
     app=APP,
