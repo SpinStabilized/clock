@@ -70,8 +70,9 @@ class MainFrame(wx.Frame):
         now = arrow.utcnow()
         for time_disp in self.time_displays:
             time_disp.update(now)
-        delay = min(999, max([1, 1000 - (arrow.utcnow().microsecond/1000)]))
-        wx.CallLater(delay, self.on_timer)
+        residual_wait = min([1000, max([1, 1000 - (arrow.utcnow().microsecond/1000)])])
+        print(residual_wait)
+        wx.CallLater(residual_wait, self.on_timer)
 
     def makeMenuBar(self) -> None:
         """Build the menu bar for this application and add it to the application.
