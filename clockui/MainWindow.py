@@ -107,4 +107,4 @@ class MainWindow(QMainWindow):
     @property
     def APPLICATION_VERSION(self) -> str:
         """The application version"""
-        return '0.2.0'
+        return '0.2.1'

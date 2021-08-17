@@ -48,6 +48,6 @@ class TimeDisplay(QWidget):
         """Called with the current time to update the display.
         
         """
-        now_text = current_time.to(self.tz_id).format('YYYY/DDDD HH:mm:ss (UTC ZZ)')
+        now_text = current_time.to(self.tz_id).format('YYYY/MM/DD HH:mm:ss (UTC ZZ)')
         updated_text = '{:<4s}{}'.format(self.tz_label, now_text)
         self.time_text.setText(updated_text)
