@@ -2,7 +2,7 @@
 
 ## Todo
 
-- [ ] Create a proper application icon
+- [ ] Add option to capture clock as a copied image
 
 ## In Progress
 

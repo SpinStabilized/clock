@@ -3,12 +3,12 @@ Multi-Timezone Clock
 ####################
 
 An application to show the time in multiple timezones. It is built in Python
-using the wxpython_ GUI framework.
+using the PyQt5_ GUI framework.
 
 Development Environment
 ***********************
 
-The source tree is built around the pipenv_ tool and uses the wxpython_ GUI
+The source tree is built around the pipenv_ tool and uses the PyQt5_ GUI
 framework. In an OS X build environment, I recommend use of the homebrew_
 package manager version of Python and pipenv_. The pipenv_ will need to be told
 to use the "framework" version of tools. If you have pipenv_ available on your
@@ -91,7 +91,7 @@ Authors
 Created By: Brian McLaughlin `brian.j.mclaughlin@nasa.gov <brian.j.mclaughlin@nasa.gov>`_
 
 
-.. _wxpython: <https://wxpython.org/>
+.. _PyQt5: <https://pypi.org/project/PyQt5/>
 .. _pipenv: <https://pipenv.pypa.io/>
 .. _homebrew: <https://brew.sh/>
 .. _py2app: <https://py2app.readthedocs.io/en/latest/>

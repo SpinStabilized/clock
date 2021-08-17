@@ -10,10 +10,11 @@ See ``README.rst`` for more information on the development and build environment
 from __future__ import annotations
 
 import logging
-import pathlib
-import wx
+import sys
 
-from clockui import ClockApp
+from PyQt5.QtWidgets import QApplication
+
+from clockui import MainWindow
 
 # Configure the logging functionality
 logging.basicConfig(filename='clock.log',
@@ -23,16 +24,16 @@ logging.basicConfig(filename='clock.log',
 logger: logging.Logger = logging.getLogger(__name__)
 
 def main() -> None:
-    """Execute the setup of the `ClockApp` and enter the ``wx`` GUI loop.
+    """Execute the setup of the `MainWindow` and enter the ``Qt`` GUI loop.
 
     """
     logger.debug('Clock Application Startup')
-    app = ClockApp()
-    app.MainLoop()
+    app = QApplication([])
+    window = MainWindow()
+    sys.exit(app.exec_())
 
 
 if __name__ == '__main__':
-    import sys
     import signal
     import platform
 

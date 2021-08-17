@@ -13,7 +13,7 @@ RESOURCES = []
 OPTIONS = {
     'iconfile': 'resources/clock.icns',
     'plist': {
-        'CFBundleShortVersionString': '0.1.0',
+        'CFBundleShortVersionString': '0.2.0',
         'CFBundleIdentifier': 'gov.nasa.xrism.Clock',
     }
 }
