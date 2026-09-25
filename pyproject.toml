@@ -1,0 +1,20 @@
+[project]
+name = "clock"
+version = "0.3.0"
+description = "An application to show the time in multiple timezones, built with PyQt5."
+readme = "README.rst"
+requires-python = ">=3.9"
+dependencies = [
+    "arrow>=1.1.1",
+    "pyqt5>=5.15.4",
+]
+
+[dependency-groups]
+dev = [
+    "py2app>=0.24",
+]
+
+[tool.uv]
+# Clock is run from source and bundled with py2app (see setup.py),
+# so uv should manage the environment without building the project itself.
+package = false
