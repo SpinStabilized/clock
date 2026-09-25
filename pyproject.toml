@@ -2,7 +2,7 @@
 name = "clock"
 version = "0.3.0"
 description = "An application to show the time in multiple timezones, built with PyQt5."
-readme = "README.rst"
+readme = "README.md"
 requires-python = ">=3.9"
 dependencies = [
     "arrow>=1.1.1",
