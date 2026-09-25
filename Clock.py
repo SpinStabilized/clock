@@ -44,7 +44,7 @@ if __name__ == '__main__':
     # The flag is set in a ``try`` and ``except`` block pair but we can simply
     # pass along if we encounter an exception. We catch and pass to prevent the
     # exception from stopping the application load.
-    if platform.system() == 'Windows':
+    if sys.platform == 'win32':
         import ctypes
         try:
             logger.info(
